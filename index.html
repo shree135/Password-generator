@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Generate a <br><span>random password</span></h1>
+    <p>Never use an insecure password again.</p>
+    <button onclick="password(15)">Generate passwords</button> 
+    <hr>
+    <div class="inputbox">
+        <input id="generate1" type="text" readonly>
+        <span onclick="copytext('generate1')" class="copyicon"><img src="copy.png" height="30px"></span>
+    </div>
+    <div class="inputbox">
+        <input id="generate2" type="text" readonly>
+        <span onclick="copytext('generate2')" class="copyicon"><img src="copy.png" height="30px"></span>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
