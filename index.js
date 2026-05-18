@@ -21,5 +21,4 @@ function copytext(inputId){
     let text=document.getElementById(inputId).value
     navigator.clipboard.writeText(text)
     alert("copied")
-    iconElement.innerHTML="✔"
 }
